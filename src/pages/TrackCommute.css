@@ -1,0 +1,84 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8fafc;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 700px;
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.status {
+  margin-bottom: 24px;
+  color: #475569;
+  font-size: 16px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.stat-box {
+  background: #f1f5f9;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.label {
+  display: block;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.value {
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.value-green {
+  font-size: 20px;
+  color: #16a34a;
+}
+
+.start-btn {
+  padding: 14px 28px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #16a34a;
+  color: white;
+  cursor: pointer;
+}
+
+.stop-btn {
+  padding: 14px 28px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #dc2626;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
